@@ -2,8 +2,8 @@
 
 A private, real-time bookmark manager built with **Next.js 15** (App Router), **Supabase** (Auth · Database · Realtime), and **Tailwind CSS**.
 
-**Live URL:** _add your Vercel URL here after deployment_
-**Repo:** _add your GitHub URL here_
+**Live URL:** https://smart-bookmarks-gold.vercel.app
+**Repo:** https://github.com/Navneet1266/smart-bookmarks
 
 ---
 
